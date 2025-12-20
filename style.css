@@ -31,8 +31,14 @@ a {
 #footerDiv {
   margin: 10px;
   background-color: rgb(154, 189, 245);
-  height: 100px;
+  min-height: 100px;
   padding: 10px;
+  display: flex;
+  flex-direction: column; /* stack footer text above icons */
+  justify-content: center; /* center icons horizontally */
+  align-items: center; /* center icons vertically */
+  gap: 8px; /* space between footer text and icons */
+  overflow: visible; /* ensure child icons are not clipped */
 }
 
 #homeDiv {
@@ -103,11 +109,57 @@ a {
 }
 
 #footertext {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  text-align: center;
+  color: rgb(11, 38, 82);
+}
+
+#github {
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: "Roboto Condensed", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400px;
-  font-style: normal;
+  margin: 0 8px; /* small horizontal spacing */
+  padding: 4px; /* small clickable area and buffer */
+}
+
+#codecademy {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 8px; /* small horizontal spacing */
+  padding: 4px; /* small clickable area and buffer */
+}
+
+#footerIcons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Prevent SVGs from being clipped or aligned to text baseline */
+#footerIcons a {
+  display: inline-block;
+  color: rgb(11, 38, 82);
+}
+
+#footerIcons svg {
+  display: block; /* remove inline baseline clipping */
+  height: 32px; /* consistent icon height */
+  width: auto; /* preserve aspect ratio */
+  max-width: 100%;
+  color: rgb(11, 38, 82);
+}
+
+/* Ensure GitHub icon uses the same color as Codecademy */
+#github,
+#github a,
+#github svg,
+#github svg path {
+  color: rgb(11, 38, 82) !important;
+  fill: rgb(11, 38, 82) !important;
 }
