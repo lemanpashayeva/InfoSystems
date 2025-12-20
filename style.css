@@ -79,14 +79,10 @@ a {
 #myname {
   font-family: "Roboto Condensed", sans-serif;
   font-optical-sizing: auto;
-  font-weight: 400px;
+  font-weight: 400;
   font-style: normal;
-}
-
-#myname {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  margin: 10px 0 0 0;
+  text-align: center;
 }
 
 #infoDiv {
@@ -96,16 +92,24 @@ a {
   margin-top: 20px;
 }
 
+/* Make page headings and paragraphs in the main content area
+   match the appearance of the name and info on the homepage */
+#bodyDiv h1,
+#myname {
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 400;
+  text-align: center;
+  margin: 10px 0 0 0;
+}
+
+#bodyDiv p,
+#bodyDiv h2,
 #info {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   width: 600px;
+  margin: 20px auto 0 auto;
   text-align: center;
   font-family: "Roboto Condensed", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 200px;
-  font-style: normal;
+  font-weight: 200;
 }
 
 #footertext {
