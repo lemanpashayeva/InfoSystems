@@ -25,10 +25,6 @@ a {
 
 #bodyDiv {
   margin: 10px;
-  height: 700px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
 
 #footerDiv {
@@ -45,26 +41,69 @@ a {
 }
 
 #homeDiv {
-  float: left;
+  display: inline-block;
   margin-right: 70px;
   margin-top: 5px;
 }
 
+#homeDiv b h1 {
+  width: 24px;
+}
+
 #aboutDiv {
-  float: left;
+  display: inline-block;
   margin-right: 70px;
   margin-top: 10px;
 }
 
 #projectsDiv {
-  float: left;
+  display: inline-block;
   margin-right: 70px;
   margin-top: 10px;
 }
 
 #funfactsDiv {
-  float: left;
+  display: inline-block;
   margin-top: 10px;
+}
+
+#meinfos {
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  margin-left: 300px;
+}
+
+.h1Div,
+.h4Div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 100px;
+
+  background-color: rgb(154, 189, 245);
+  border-radius: 25px;
+  width: 800px;
+  padding: 50px;
+}
+
+/* Stack the two h4 elements in the first .h4Div vertically.
+   Use the first .h1Div followed by its adjacent .h4Div so the selector
+   matches the intended section even though both are divs. */
+.h1Div:first-of-type + .h4Div {
+  flex-direction: column;
+  gap: 12px; /* space between the two h4s */
+}
+
+h1,
+h4 {
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 400;
+  text-align: center;
+  margin: 10px 0 0 0;
+  width: 800px;
+  color: rgb(11, 38, 82);
 }
 
 #footertext {

@@ -42,25 +42,25 @@ a {
 }
 
 #homeDiv {
-  float: left;
+  display: inline-block;
   margin-right: 70px;
   margin-top: 5px;
 }
 
 #aboutDiv {
-  float: left;
+  display: inline-block;
   margin-right: 70px;
   margin-top: 10px;
 }
 
 #projectsDiv {
-  float: left;
+  display: inline-block;
   margin-right: 70px;
   margin-top: 10px;
 }
 
 #funfactsDiv {
-  float: left;
+  display: inline-block;
   margin-top: 10px;
 }
 
@@ -81,7 +81,7 @@ a {
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  margin: 10px 0 0 0;
+  margin: 10px;
   text-align: center;
 }
 
