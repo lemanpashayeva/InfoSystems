@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  align-items: center;
+  background-color: rgb(213, 222, 235);
+}
+
+a {
+  text-decoration: none;
+  color: rgb(11, 38, 82);
+  background-color: transparent;
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#headerDiv {
+  margin: 10px;
+  height: 100px;
+  background-color: rgb(154, 189, 245);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#bodyDiv {
+  margin: 10px;
+  height: 700px;
+}
+
+#footerDiv {
+  margin: 10px;
+  background-color: rgb(154, 189, 245);
+  height: 100px;
+  padding: 10px;
+}
+
+#homeDiv {
+  float: left;
+  margin-right: 70px;
+  margin-top: 5px;
+}
+
+#aboutDiv {
+  float: left;
+  margin-right: 70px;
+  margin-top: 10px;
+}
+
+#projectsDiv {
+  float: left;
+  margin-right: 70px;
+  margin-top: 10px;
+}
+
+#funfactsDiv {
+  float: left;
+  margin-top: 10px;
+}
+
+#imgDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#profilepic {
+  width: 200px;
+  height: 200px;
+  border-radius: 100px;
+}
+
+#myname {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  font-style: normal;
+}
+
+#myname {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#infoDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+#info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 600px;
+  text-align: center;
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200px;
+  font-style: normal;
+}
+
+#footertext {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  font-style: normal;
+}
